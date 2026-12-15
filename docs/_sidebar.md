@@ -52,8 +52,5 @@
 
 * Other documentation
   * [VSCP documentation home](https://docs.vscp.org)
-
-
-
-
-
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/pyvscp/releases/download/docs-latest/pyvscp.pdf)
