@@ -30,7 +30,6 @@
   
   * [guid](guid.md)
     * [constructor](guid_constructor.md)
-    * [getArrayFromString](guid_getarrayfromstring)
     * [setFromString](guid_setfromstring.md)
     * [getAsString](guid_getasstring.md)
     * [reverse](guid_reverse.md)
